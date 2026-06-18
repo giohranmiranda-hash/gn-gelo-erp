@@ -1,0 +1,6 @@
+{
+  "name": "GN Gelo ERP",
+  "description": "Sistema integrado de excelência corporativa para gestão de produção, logística, finanças e metas do GN Gelo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

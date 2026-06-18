@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0e0e0e; 
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2a2a; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4d4637; 
+}
+
+/* Base resets & styles */
+body {
+  font-family: var(--font-sans);
+  background-color: #0A0A0A;
+  color: #e5e2e1;
+}
+
+/* Custom styles matching style guidelines */
+.premium-card {
+  background-color: #141414;
+  border: 1px solid #222222;
+  transition: all 0.3s ease;
+}
+
+.premium-card:hover {
+  border-color: #e6c364;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 10px rgba(201, 168, 76, 0.1);
+}
+
+.progress-bar-glow {
+  box-shadow: 0 0 10px rgba(201, 168, 76, 0.5);
+}
+
+.glass-panel {
+  background: rgba(20, 20, 20, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 226, 225, 0.05);
+}
+
+.soft-shadow {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Utility for no scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
